@@ -7,7 +7,7 @@ My solutions for [Advent of Code 2015](https://adventofcode.com/2015) written in
 | Day | Title / File | Part 1 | Part 2 |
 | :---: | :--- | :---: | :---: |
 | 01 | [Day 1](1.py) | ⭐ | ⭐ |
-| 02 | Day 2 | | |
+| 02 | [Day 2](2.py) | ⭐ | ⭐ |
 | 03 | Day 3 | | |
 | 04 | Day 4 | | |
 | 05 | Day 5 | | |
